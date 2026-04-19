@@ -1,0 +1,6 @@
+$ curl -F "file=@test.txt" https://file.io
+{"success":true,"key":"2ojE41","link":"https://file.io/2ojE41","expiry":"14 days"}
+$ curl https://file.io/2ojE41
+This is a test
+$ curl https://file.io/2ojE41
+{"success":false,"error":404,"message":"Not Found"}
